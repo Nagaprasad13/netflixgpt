@@ -68,3 +68,20 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+# Netflix gpt
+ -create react app
+ -configuration installed for tailwind
+# Features
+-log out (not a user)
+ -log in user
+-login in(user)
+ -Browser page(after authentication)
+  -Header
+  -Movie
+    -trailer of the movie page
+    -movie title and description
+    -movie suggestion
+     -movie list(a lot -vertaical scrolling)
+
+  -
+
